@@ -1,6 +1,7 @@
 """Analyze any file: parse headers + entropy + strings."""
 import sys
 from pathlib import Path
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from reverse_forge.entropy_strings import shannon_entropy, strings_with_offsets
 from reverse_forge.pe_elf import parse_file

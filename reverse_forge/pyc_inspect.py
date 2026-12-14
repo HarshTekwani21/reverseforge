@@ -11,8 +11,8 @@ reconstructs the code object and ``dis`` only *reads* it.
 from __future__ import annotations
 
 import dis
-import io
 import importlib.util
+import io
 import marshal
 import struct
 import types

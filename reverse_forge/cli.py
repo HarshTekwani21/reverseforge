@@ -187,8 +187,8 @@ def cmd_demo(seed: int) -> int:
     body = "\n".join(
         [
             f"Wrote {crackme_path} ({len(data)} bytes) with --seed {seed}.",
-            f"The XOR key/mask are encoded in the prologue; the expected",
-            f"byte for each position is stored as flag[i] ^ key ^ i.",
+            "The XOR key/mask are encoded in the prologue; the expected",
+            "byte for each position is stored as flag[i] ^ key ^ i.",
             "",
             format_disassembly(data),
             "",

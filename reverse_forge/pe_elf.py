@@ -81,7 +81,6 @@ _ELF_MACHINES = {
     3: "EM_386 (x86)",
     0x3E: "EM_X86_64",
     40: "EM_ARM",
-    62: "EM_X86_64",
     183: "EM_AARCH64",
 }
 

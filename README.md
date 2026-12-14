@@ -1,5 +1,7 @@
 # ReverseForge — Binary Analysis & Crackme Reversing Workbench
 
+[![CI](https://github.com/HarshTekwani21/reverseforge/actions/workflows/ci.yml/badge.svg)](https://github.com/HarshTekwani21/reverseforge/actions/workflows/ci.yml) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A small, **stdlib-only** Python project that demonstrates the first steps of
 binary reversing on files and formats it generates itself:
 
@@ -125,7 +127,7 @@ licence checks, DRM, or protections on software you do not own, and do not
 analyse or redistribute other people's binaries without permission.
 
 
-## Project layout (professional)
+## Project structure
 
 ```
 01_reverse_engineering/
